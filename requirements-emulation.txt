@@ -1,0 +1,3 @@
+# Optional, pinned research/test dependencies. Main m1fw CLI needs neither.
+unicorn==2.1.4
+capstone==5.0.7

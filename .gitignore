@@ -1,0 +1,13 @@
+# Vendor-derived bytes, raw decompiler evidence and local tool caches are not part of the source release.
+evidence/
+derived/
+tmp-rea/
+.tmp-rea-bin/
+research/fcc-internal-photos/
+__pycache__/
+*.pyc
+*.elf
+*.o
+*.raw
+*.pdf
+.DS_Store
